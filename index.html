@@ -1,197 +1,116 @@
+<!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta http-equiv="Content-Type" content="text/html; iso-8859-1"/>
-        <meta name="keywords" content="diaz, angulo, diazangulo, jose, maria, luis, manuel, pagina, personal, personal, page"/>
-        <meta name="description" content="Personal homepage of Jose and Luis Diaz Angulo"/>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiazAngulo.com</title>
+  <meta name="description" content="Personal homepage of Jose and Luis Diaz Angulo">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://www.diazangulo.com/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f4ef; --ink: #1e2422; --soft: #5d6663; --line: #d9d5cb; --accent: #0b6b58;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #141817; --ink: #ecebe6; --soft: #a0a9a5; --line: #2f3634; --accent: #6fcdb6; }
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh; min-height: 100svh;
+      display: flex; flex-direction: column;
+      max-width: 980px; margin: 0 auto; padding: 28px 32px 48px;
+      background: var(--bg); color: var(--ink);
+      font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+    header { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; }
+    h1 { font-size: 18px; font-weight: 650; letter-spacing: -.01em; }
+    nav { display: flex; gap: 18px; font-size: 15px; color: var(--soft); }
+    nav a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; }
+    main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; align-content: center; padding: 56px 0; }
+    section + section { border-left: 1px solid var(--line); padding-left: 72px; }
+    .photo { width: 128px; height: 128px; border-radius: 50%; overflow: hidden; }
+    .photo img { display: block; width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); }
+    .photo img[src$="luis.png"] { transform: translate(-1px, 1px) scale(1.1); } /* the picture is already a circle on white: crop its rim */
+    h2 { margin-top: 28px; font-size: 32px; line-height: 1.15; font-weight: 650; letter-spacing: -.025em; text-wrap: balance; }
+    .role { margin-top: 12px; color: var(--soft); }
+    .role a { color: var(--accent); }
+    .role a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    ul { list-style: none; padding: 0; margin-top: 28px; }
+    li a { display: inline-flex; align-items: center; gap: 14px; padding: 7px 0; }
+    svg { width: 18px; height: 18px; flex: none; fill: currentColor; }
+    svg.line { fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+    @media (max-width: 700px) {
+      body { padding: 22px 24px 40px; }
+      main { grid-template-columns: 1fr; padding: 44px 0 0; align-content: start; }
+      section + section { border-left: 0; border-top: 1px solid var(--line); padding: 44px 0 0; margin-top: 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>DiazAngulo.com</h1>
+    <nav aria-label="Language">
+      <a href="?es" hreflang="es" lang="es">Español</a>
+      <a href="?en" hreflang="en" lang="en">English</a>
+    </nav>
+  </header>
 
-        <title>DiazAngulo.com</title>
-        <style type="text/css">
-            html {
-                font-family: Arial, serif;
-                font-size: 12pt;
-                color: #555555;
-            }
+  <main>
+    <section>
+      <div class="photo"><img src="img/luis.png" width="128" height="128" alt="Luis Diaz Angulo" data-es-alt="Luis M. Díaz Angulo"></div>
+      <h2 data-es="Luis M. Díaz Angulo">Luis Diaz Angulo</h2>
+      <p class="role"><span data-es="Profesor en la">Professor at the</span> <a href="https://www.ugr.es" data-es="Universidad de Granada">University of Granada</a><br>Granada</p>
+      <ul>
+          <li><a href="https://scholar.google.com/citations?user=GG4ZAOgAAAAJ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg><span data-es="Publicaciones">Papers</span></a></li>
+          <li><a href="https://www.researchgate.net/profile/Luis-Angulo-8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.586 0c-.818 0-1.508.19-2.073.565-.563.377-.97.936-1.213 1.68a3.193 3.193 0 0 0-.112.437 8.365 8.365 0 0 0-.078.53 9 9 0 0 0-.05.727c-.01.282-.013.621-.013 1.016a31.121 31.123 0 0 0 .014 1.017 9 9 0 0 0 .05.727 7.946 7.946 0 0 0 .077.53h-.005a3.334 3.334 0 0 0 .113.438c.245.743.65 1.303 1.214 1.68.565.376 1.256.564 2.075.564.8 0 1.536-.213 2.105-.603.57-.39.94-.916 1.175-1.65.076-.235.135-.558.177-.93a10.9 10.9 0 0 0 .043-1.207v-.82c0-.095-.047-.142-.14-.142h-3.064c-.094 0-.14.047-.14.141v.956c0 .094.046.14.14.14h1.666c.056 0 .084.03.084.086 0 .36 0 .62-.036.865-.038.244-.1.447-.147.606-.108.385-.348.664-.638.876-.29.212-.738.35-1.227.35-.545 0-.901-.15-1.21-.353-.306-.203-.517-.454-.67-.915a3.136 3.136 0 0 1-.147-.762 17.366 17.367 0 0 1-.034-.656c-.01-.26-.014-.572-.014-.939a26.401 26.403 0 0 1 .014-.938 15.821 15.822 0 0 1 .035-.656 3.19 3.19 0 0 1 .148-.76 1.89 1.89 0 0 1 .742-1.01c.344-.244.593-.352 1.137-.352.508 0 .815.096 1.144.303.33.207.528.492.764.925.047.094.111.118.198.07l1.044-.43c.075-.048.09-.115.042-.199a3.549 3.549 0 0 0-.466-.742 3 3 0 0 0-.679-.607 3.313 3.313 0 0 0-.903-.41A4.068 4.068 0 0 0 19.586 0zM8.217 5.836c-1.69 0-3.036.086-4.297.086-1.146 0-2.291 0-3.007-.029v.831l1.088.2c.744.144 1.174.488 1.174 2.264v11.288c0 1.777-.43 2.12-1.174 2.263l-1.088.2v.832c.773-.029 2.12-.086 3.465-.086 1.29 0 2.951.057 3.667.086v-.831l-1.49-.2c-.773-.115-1.174-.487-1.174-2.264v-4.784c.688.057 1.29.057 2.206.057 1.748 3.123 3.41 5.472 4.355 6.56.86 1.032 2.177 1.691 3.839 1.691.487 0 1.003-.086 1.318-.23v-.744c-1.031 0-2.063-.716-2.808-1.518-1.26-1.376-2.95-3.582-4.355-6.074 2.32-.545 4.04-2.722 4.04-4.9 0-3.208-2.492-4.698-5.758-4.698zm-.515 1.29c2.406 0 3.839 1.26 3.839 3.552 0 2.263-1.547 3.782-4.097 3.782-.974 0-1.404-.03-2.063-.086v-7.19c.66-.059 1.547-.059 2.32-.059z"/></svg><span>ResearchGate</span></a></li>
+          <li><a href="https://github.com/lmdiazangulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></li>
+          <li><a href="https://www.linkedin.com/in/luis-manuel-diaz-angulo-86768044/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
+          <li><a href="https://x.com/lmdiazangulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@lmdiazangulo</span></a></li>
+          <li><a href="https://www.facebook.com/lmdiazangulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></a></li>
+          <li><a href="#" data-contact="bG1AZGlhemFuZ3Vsby5jb20="><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6.5L21 7"/></svg><span data-es="Correo">Email</span></a></li>
+      </ul>
+    </section>
 
-            a {
-                text-decoration: none;
-                color: #0066DD;
-            }
+    <section>
+      <div class="photo"><img src="img/jose.jpg" width="128" height="128" alt="Jose Diaz Angulo" data-es-alt="José María Díaz Angulo"></div>
+      <h2 data-es="José María Díaz Angulo">Jose Diaz Angulo</h2>
+      <p class="role"><span data-es="Director general en">Managing Director at</span> <a href="https://www.aircury.com" data-es-href="https://www.aircury.es">Aircury</a><br><span data-es="Londres">London</span></p>
+      <ul>
+          <li><a href="https://github.com/j-d"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg><span>GitHub</span></a></li>
+          <li><a href="https://www.linkedin.com/profile/view?id=55229858"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a></li>
+          <li><a href="https://x.com/jmdiazangulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg><span>@jmdiazangulo</span></a></li>
+          <li><a href="https://www.facebook.com/jmdiazangulo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg><span>Facebook</span></a></li>
+          <li><a href="#" data-contact="am1AZGlhemFuZ3Vsby5jb20="><svg viewBox="0 0 24 24" aria-hidden="true" class="line"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6.5L21 7"/></svg><span data-es="Correo">Email</span></a></li>
+      </ul>
+    </section>
+  </main>
 
-            a:hover {
-                text-decoration: underline;
-            }
+  <script>
+    const query = new URLSearchParams(location.search);
+    const lang = query.has('en') ? 'en'
+      : query.has('es') ? 'es'
+      : (navigator.language || 'en').startsWith('es') ? 'es' : 'en';
 
-            a img {
-                vertical-align: text-top;
-            }
+    document.querySelector(`nav a[hreflang="${lang}"]`).setAttribute('aria-current', 'true');
 
-            table, td {
-                vertical-align: top;
-            }
+    if (lang === 'es') {
+      document.documentElement.lang = 'es';
+      document.querySelector('meta[name="description"]').content = 'Página personal de José María y Luis M. Díaz Angulo';
+      document.querySelector('nav').setAttribute('aria-label', 'Idioma');
+      document.querySelectorAll('[data-es]').forEach(e => { e.textContent = e.dataset.es; });
+      document.querySelectorAll('[data-es-alt]').forEach(e => { e.alt = e.dataset.esAlt; });
+      document.querySelectorAll('[data-es-href]').forEach(e => { e.href = e.dataset.esHref; });
+    }
 
-            .leftMargin {
-                padding-left: 75px;
-
-            }
-
-            .languages {
-                text-align: right;
-                color: #AAAAAA;
-            }
-
-            .languages a {
-                color: #AAAAAA;
-            }
-
-            .name {
-                text-align: center;
-                font-size: 14pt;
-            }
-
-            .aftername {
-                text-align: center;
-                font-style: italic;
-                font-size: 11pt;
-            }
-        </style>
-    </head>
-
-    <body>
-        <div class="languages">
-            <a href="?es">Español</a>
-            |
-            <a href="?en">English</a>
-        </div>
-
-        <table style="margin-left:auto; margin-right:auto;">
-            <tr>
-                <td colspan="3">
-                    <h1>DiazAngulo.com</h1>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <img src="img/luis.jpg" id="luis_pic" alt="Luis Diaz Angulo" width="359" height="359"/>
-                    <div class="name" id="luis_name">Luis Diaz Angulo</div>
-                    <div class="aftername" id="luis_title">
-                        Researcher at <a href="http://www.ugr.es">University of Granada</a><br>Granada
-                    </div>
-                </td>
-                <td style="width:50px;">
-                </td>
-                <td>
-                    <img src="img/jose.jpg" id="jose_pic" alt="Jose Diaz Angulo" width="359" height="359"/>
-                    <div class="name" id="jose_name">Jose Diaz Angulo</div>
-                    <div class="aftername" id="jose_title">
-                        Managing Director at <a href="http://www.aircury.com">Aircury</a><br>London
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td colspan="3">&nbsp;</td>
-            </tr>
-            <tr>
-                <td class="leftMargin">
-                    <p>
-                        <a href="http://scholar.google.co.uk/citations?user=GG4ZAOgAAAAJ"><img src="img/paper.png" alt="Papers" width="16" height="16" id="papers_img"/></a>
-                        <a href="http://scholar.google.co.uk/citations?user=GG4ZAOgAAAAJ" id="papers_label">Papers</a>
-                    </p>
-                    <p>
-                        <a href="http://www.researchgate.net/profile/Luis_Angulo5/"><img src="img/researchgate.png" alt="ResearchGate" width="16" height="16"/></a>
-                        <a href="http://www.researchgate.net/profile/Luis_Angulo5/">ResearchGate</a>
-                    </p>
-                    <p>
-                        <a href="http://www.linkedin.com/profile/view?id=156931279"><img src="img/linkedin.png" alt="LinkedIn" width="16" height="16"/></a>
-                        <a href="http://www.linkedin.com/profile/view?id=156931279">LinkedIn</a>
-                    </p>
-                    <p>
-                        <a href="http://twitter.com/#!/lmdiazangulo"><img src="img/twitter.png" alt="Twitter" width="16" height="16"/></a>
-                        <a href="http://twitter.com/#!/lmdiazangulo">@lmdiazangulo</a>
-                    </p>
-                    <p>
-                        <a href="http://www.facebook.com/lmdiazangulo"><img src="img/facebook.png" alt="Facebook" width="16" height="16"/></a>
-                        <a href="http://www.facebook.com/lmdiazangulo">Facebook</a>
-                    </p>
-                    <p>
-                        <a href="https://plus.google.com/112698550595059288917"><img src="img/plus.png" alt="Google+" width="16" height="16"/></a>
-                        <a href="https://plus.google.com/112698550595059288917">Google+</a>
-                    </p>
-                    <p>
-                        <a id="luis_email_img" href="#" data-contact="bG1AZGlhemFuZ3Vsby5jb20=" onfocus="this.href = 'mailto:' + atob(this.dataset.contact)" title="Show email address"><img src="img/email.png" alt="Email" width="16" height="16"/></a>
-                        <a id="luis_email" href="#" data-contact="bG1AZGlhemFuZ3Vsby5jb20=" onfocus="this.href = 'mailto:' + atob(this.dataset.contact)" title="Show email address">Email</a>
-                    </p>
-                </td>
-                <td>
-                </td>
-                <td class="leftMargin">
-                    <p>
-                        <a href="http://www.linkedin.com/profile/view?id=55229858"><img src="img/linkedin.png" alt="LinkedIn" width="16" height="16"/></a>
-                        <a href="http://www.linkedin.com/profile/view?id=55229858">LinkedIn</a>
-                    </p>
-                    <p>
-                        <a href="http://twitter.com/#!/jmdiazangulo"><img src="img/twitter.png" alt="Twitter" width="16" height="16"/></a>
-                        <a href="http://twitter.com/#!/jmdiazangulo">@jmdiazangulo</a>
-                    </p>
-                    <p>
-                        <a href="http://www.facebook.com/jmdiazangulo"><img src="img/facebook.png" alt="Facebook" width="16" height="16"/></a>
-                        <a href="http://www.facebook.com/jmdiazangulo">Facebook</a>
-                    </p>
-                    <p>
-                        <a href="https://plus.google.com/106009568255025372653"><img src="img/plus.png" alt="Google+" width="16" height="16"/></a>
-                        <a href="https://plus.google.com/106009568255025372653">Google+</a>
-                    </p>
-                    <p>
-                        <a id="jose_email_img" href="#" data-contact="am1AZGlhemFuZ3Vsby5jb20=" onfocus="this.href = 'mailto:' + atob(this.dataset.contact)" title="Show email address"><img src="img/email.png" alt="Email" width="16" height="16"/></a>
-                        <a id="jose_email" href="#" data-contact="am1AZGlhemFuZ3Vsby5jb20=" onfocus="this.href = 'mailto:' + atob(this.dataset.contact)" title="Show email address">Email</a>
-                    </p>
-                </td>
-            </tr>
-        </table>
-    </body>
-    <script>
-        let lang = navigator.languages
-            ? navigator.languages[0].slice(0,2)
-            : (navigator.language.slice(0,2) || navigator.userLanguage).slice(0,2);
-
-        const urlParams = new URLSearchParams(window.location.search);
-
-        if (urlParams.has('en')) {
-            lang = 'en';
-        } else if (urlParams.has('es')) {
-            lang = 'es';
-        } else if (lang !== 'en' && lang !== 'es') {
-            lang = 'en';
-        }
-
-        if (lang === 'es') {
-            const texts = {
-                description: 'Página personal de José María y Luis M. Díaz Angulo',
-                luis: 'Luis M. Díaz Angulo',
-                luis_title: 'Investigador en la <a href="http://www.ugr.es">Universidad de Granada</a><br>Granada',
-                jose: 'José María Díaz Angulo',
-                jose_title: 'Director general en <a href="http://www.aircury.es">Aircury</a><br>Londres',
-                papers: 'Publicaciones',
-                show_email: 'Muestra la dirección de correo',
-            };
-
-            document.getElementsByTagName('html')[0].setAttribute('lang', 'es');
-
-            document.getElementById('luis_pic').setAttribute('alt', texts['luis']);
-            document.getElementById('jose_pic').setAttribute('alt', texts['jose']);
-
-            document.getElementById('luis_name').innerHTML = texts['luis'];
-            document.getElementById('jose_name').innerHTML = texts['jose'];
-
-            document.getElementById('luis_title').innerHTML = texts['luis_title'];
-            document.getElementById('jose_title').innerHTML = texts['jose_title'];
-
-            document.getElementById('papers_img').setAttribute('alt', texts['papers']);
-            document.getElementById('papers_label').innerHTML = texts['papers'];
-
-            document.getElementById('luis_email_img').setAttribute('title', texts['show_email']);
-            document.getElementById('luis_email').setAttribute('title', texts['show_email']);
-            document.getElementById('jose_email_img').setAttribute('title', texts['show_email']);
-            document.getElementById('jose_email').setAttribute('title', texts['show_email']);
-        }
-    </script>
+    // The addresses are only put together when someone goes to use them, to keep them from simple harvesters.
+    document.querySelectorAll('[data-contact]').forEach(a => {
+      const reveal = () => { a.href = 'mailto:' + atob(a.dataset.contact); };
+      ['pointerenter', 'pointerdown', 'focus', 'click'].forEach(type => a.addEventListener(type, reveal));
+    });
+  </script>
+</body>
 </html>
